@@ -5,7 +5,7 @@
     "password": "",
     "type": "offline"
   },
-  "server": hiiii78.aternos.me:64397
+  "server": "hiiii78.aternos.me:64397"
     "ip": "",
     "port": 63278,
     "version": "",
@@ -16,7 +16,7 @@
     "x": 0,
     "y": 100,
     "z": 0
-  }, hiiii78.aternos.me:64397
+  }, hiiii78. "aternos.me:64397"
   "utils": {
     "auto-auth": {
       "enabled": false,
