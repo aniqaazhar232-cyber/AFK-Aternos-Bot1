@@ -5,8 +5,8 @@
     "password": "",
     "type": "offline"
   },
-  "server": {
-    "ip": "afkbott.aternos.me",
+  "server": hiiii78.aternos.me:64397
+    "ip": "",
     "port": 63278,
     "version": "",
     "try-creative": false
@@ -16,7 +16,7 @@
     "x": 0,
     "y": 100,
     "z": 0
-  },
+  }, hiiii78.aternos.me:64397
   "utils": {
     "auto-auth": {
       "enabled": false,
